@@ -2,24 +2,16 @@
 
 Live at **[https://rupertluo.github.io/](https://rupertluo.github.io/)**
 
-A clean, zero-dependency academic homepage with English / 中文 bilingual switching, Light / Dark themes, publication category filters, expandable abstracts, and one-click BibTeX copying.
-
-## Structure
-
-- `index.html` — Page layout, SEO / Open Graph metadata, and JSON-LD schema
-- `assets/data.js` — All profile content (bio, news, publications, BibTeX, experience, open source)
-- `assets/style.css` — Editorial light/dark/print stylesheet
-- `assets/app.js` — Bilingual rendering, filtering, and BibTeX interactions
-- `assets/avatar.jpg` — Profile photo (replace directly to update your portrait)
-- `valley/` — Archived 2023 Valley project website (`/valley/`)
+Built with the official **[al-folio](https://github.com/alshedivat/al-folio)** academic Jekyll theme (`v1.x`) and deployed automatically via GitHub Actions to `gh-pages`.
 
 ## How to Update
 
-1. **Add a paper or news item**: Edit `assets/data.js` (`publications` or `news` array).
-2. **Replace your photo**: Overwrite `assets/avatar.jpg`.
-3. **Preview locally**:
-   ```bash
-   python3 -m http.server 8000
-   ```
-   Then open `http://localhost:8000`.
-4. **Publish**: Commit and push to `main` — GitHub Pages automatically deploys within ~1 minute.
+- **Profile & Bio**: Edit `_pages/about.md` and `_data/socials.yml`
+- **Avatar**: Replace `assets/img/prof_pic.jpg`
+- **Publications**: Edit `_bibliography/papers.bib` (and place paper teaser thumbnails in `assets/img/publication_preview/`)
+- **News**: Add a dated markdown file under `_news/`
+- **CV**: Edit `_data/cv.yml` (and optionally add a PDF at `assets/pdf/cv.pdf` and reference it in `_pages/cv.md`)
+- **Projects / Repositories**: Edit `_projects/` and `_data/repositories.yml`
+- **Archive**: The original 2023 Valley project website is preserved at `/valley/`
+
+Push to `main` and GitHub Actions (`.github/workflows/deploy.yml`) will automatically build and deploy the updated site to `gh-pages`.

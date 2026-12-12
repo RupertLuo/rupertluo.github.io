@@ -1,0 +1,13 @@
+github_users:
+  - RupertLuo
+
+repo_description_lines_max: 2
+
+github_repos:
+  - nvidia/cosmos
+  - RupertLuo/Valley
+  - RupertLuo/VoCoT
+  - bytedance/Valley
+  - jefferyZhan/GThinker
+  - RUCAIBox/PTS
+  - RupertLuo/operation_diagnosis

@@ -1,0 +1,39 @@
+"CVPR 2026":
+  url: https://cvpr.thecvf.com/
+  color: "#00369f"
+
+"ICLR 2026":
+  url: https://iclr.cc/
+  color: "#1b5e4b"
+
+"ACM TOMCCAP":
+  url: https://dl.acm.org/journal/tomm
+  color: "#006d77"
+
+"NAACL 2025":
+  url: https://aclanthology.org/venues/naacl/
+  color: "#2d6a4f"
+
+"LREC-COLING 2024":
+  url: https://aclanthology.org/events/lrec-2024/
+  color: "#3b5998"
+
+"CCL 2024":
+  url: https://aclanthology.org/volumes/2024.ccl-2/
+  color: "#4a5568"
+
+"CIKM 2021":
+  url: https://dl.acm.org/doi/proceedings/10.1145/3459637
+  color: "#00369f"
+
+"NVIDIA Tech Report":
+  url: https://research.nvidia.com/labs/cosmos-lab/cosmos3
+  color: "#5f9600"
+
+"Tech Report":
+  url: https://github.com/bytedance/Valley
+  color: "#525866"
+
+"arXiv":
+  url: https://arxiv.org/
+  color: "#b31b1b"

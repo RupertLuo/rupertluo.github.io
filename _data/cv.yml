@@ -1,0 +1,118 @@
+cv:
+  name: Ruipu Luo (罗瑞璞)
+  label: Researcher at NVIDIA · Cosmos Lab
+  email: ruipuluo@gmail.com
+  location: Shanghai, China
+  image: ""
+  summary: Researcher at NVIDIA (Cosmos Lab) working on Omnimodal World Foundation Models and Multimodal Reasoning for Physical AI. Previously Multimodal AI Researcher at ByteDance; B.S. & M.S. in Data Science from Fudan University.
+
+  social_networks:
+    - network: GitHub
+      username: RupertLuo
+    - network: LinkedIn
+      username: "%E7%91%9E%E7%92%9E-%E7%BD%97-b54042211"
+
+  sections:
+    Experience:
+      - company: NVIDIA (Cosmos Lab)
+        position: Researcher
+        location: Shanghai, China
+        start_date: 2026-01
+        end_date: present
+        summary: Working on omnimodal World Foundation Models (Cosmos 3) for Physical AI.
+        highlights:
+          - Contributed to Cosmos 3 Reasoner Pre-Training and Pre-Training Data curation.
+          - Unified multimodal understanding and generation across language, image, video, audio, and action.
+
+      - company: ByteDance
+        position: Multimodal AI Researcher
+        location: Shanghai, China
+        start_date: 2023-06
+        end_date: 2026-01
+        summary: Researched and built large-scale multimodal foundation models and multimodal reasoning systems.
+        highlights:
+          - Initiated and co-developed the Valley series (Valley [ACM TOMCCAP], Valley2, Valley2.5).
+          - Co-developed visually grounded multimodal reasoning and RL methods including VoCoT (NAACL 2025), GThinker (CVPR 2026), and Perception-Time Scaling (ICLR 2026).
+
+    Education:
+      - institution: Fudan University
+        location: Shanghai, China
+        url: https://www.fudan.edu.cn/en/
+        area: Data Science (School of Data Science, Fudan DISC Lab)
+        studyType: M.S.
+        start_date: 2021-09
+        end_date: 2024-06
+        highlights:
+          - Advised by Prof. Zhongyu Wei (Fudan DISC Lab).
+          - Research on Multimodal Large Language Models, Embodied Vision-and-Language Decision Making, and Structured Knowledge Reasoning.
+
+      - institution: Fudan University
+        location: Shanghai, China
+        url: https://www.fudan.edu.cn/en/
+        area: Data Science (School of Data Science)
+        studyType: B.S.
+        start_date: 2016-09
+        end_date: 2021-06
+        highlights:
+          - Undergraduate research at Fudan DISC Lab; first-author CIKM 2021 paper on procedure-graph operation diagnosis.
+
+    Publications:
+      - title: "Cosmos 3: Omnimodal World Models for Physical AI"
+        authors:
+          - NVIDIA (Contributor — Ruipu Luo et al.)
+        publisher: NVIDIA Technical Report / arXiv:2606.02800
+        releaseDate: 2026-06
+        url: https://arxiv.org/abs/2606.02800
+
+      - title: "GThinker: Towards General Multimodal Reasoning via Cue-Guided Rethinking"
+        authors:
+          - Yufei Zhan, Ziheng Wu, Yousong Zhu, Rongkun Xue, Guanghao Zhou, Ruipu Luo, et al.
+        publisher: CVPR 2026 (Main)
+        releaseDate: 2026-06
+        url: https://openaccess.thecvf.com/content/CVPR2026/html/Zhan_GThinker_Towards_General_Multimodal_Reasoning_via_Cue-Guided_Rethinking_CVPR_2026_paper.html
+
+      - title: "Unleashing Perception-Time Scaling to Multimodal Reasoning Models"
+        authors:
+          - Yifan Li, Zhenghao Chen, Ziheng Wu, Kun Zhou, Ruipu Luo, Can Zhang, Zhentao He, Yufei Zhan, Wayne Xin Zhao, Minghui Qiu
+        publisher: ICLR 2026
+        releaseDate: 2026-04
+        url: https://openreview.net/forum?id=WGIcXH9rk9
+
+      - title: "Valley: Video Assistant with Large Language Model Enhanced Ability"
+        authors:
+          - Ruipu Luo*, Ziwang Zhao*, Min Yang*, Zheming Yang, Minghui Qiu, Tao Wang, Zhongyu Wei, Yanhao Wang, Cen Chen
+        publisher: ACM TOMCCAP 2026
+        releaseDate: 2026-02
+        url: https://doi.org/10.1145/3796716
+
+      - title: "VoCoT: Unleashing Visually Grounded Multi-Step Reasoning in Large Multi-Modal Models"
+        authors:
+          - Zejun Li*, Ruipu Luo*, Jiwen Zhang, Minghui Qiu, Xuanjing Huang, Zhongyu Wei
+        publisher: NAACL 2025 (Main)
+        releaseDate: 2025-05
+        url: https://aclanthology.org/2025.naacl-long.192/
+
+      - title: "DELAN: Dual-Level Alignment for Vision-and-Language Navigation by Cross-Modal Contrastive Learning"
+        authors:
+          - Mengfei Du*, Binhao Wu*, Jiwen Zhang, Zhihao Fan, Zejun Li, Ruipu Luo, Xuanjing Huang, Zhongyu Wei
+        publisher: LREC-COLING 2024
+        releaseDate: 2024-05
+        url: https://aclanthology.org/2024.lrec-main.411/
+
+      - title: "Operation Diagnosis on Procedure Graph: The Task and Dataset"
+        authors:
+          - Ruipu Luo, Qi Zhu, Qin Chen, Siyuan Wang, Zhongyu Wei, Weijian Sun, Shuang Tang
+        publisher: CIKM 2021
+        releaseDate: 2021-11
+        url: https://doi.org/10.1145/3459637.3482157
+
+    Interests:
+      - name: Research Areas
+        icon: fa-solid fa-tag
+        keywords: "Omnimodal World Models, Physical AI, Multimodal LLMs, Multimodal Reasoning & RL, Video Understanding, Embodied AI"
+
+    Languages:
+      - name: Chinese
+        summary: "Native"
+      - name: English
+        summary: "Professional working proficiency"
